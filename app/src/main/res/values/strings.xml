@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Nosso Tempo</string>
+    <string name="widget_label">Nosso Tempo</string>
+
+    <string name="home_title">Nosso Tempo</string>
+    <string name="empty_state_message">Ainda não tem uma data definida.\nToque no botão abaixo para escolher quando vocês começaram a namorar.</string>
+    <string name="pick_date_button">Escolher data</string>
+    <string name="change_date_button">Alterar data</string>
+    <string name="since_label">Juntos desde %1$s</string>
+
+    <string name="unit_days">dias</string>
+    <string name="unit_hours">horas</string>
+    <string name="unit_minutes">minutos</string>
+    <string name="unit_seconds">segundos</string>
+
+    <string name="widget_setup_hint">Abra o app para escolher a data</string>
+    <string name="widget_units_hint">horas : minutos : segundos</string>
+</resources>

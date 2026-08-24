@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="rose_50">#FFF5F1F4</color>
+    <color name="rose_100">#FFFFE4EC</color>
+    <color name="rose_500">#FFE8558D</color>
+    <color name="rose_600">#FFD13D74</color>
+    <color name="rose_700">#FFB02B5C</color>
+    <color name="rose_900">#FF3A0E1E</color>
+
+    <color name="widget_bg_start">#FFFF7FA6</color>
+    <color name="widget_bg_end">#FFB4487A</color>
+    <color name="widget_text_primary">#FFFFFFFF</color>
+    <color name="widget_text_secondary">#F2FFFFFF</color>
+</resources>
